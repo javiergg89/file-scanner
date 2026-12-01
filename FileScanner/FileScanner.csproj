@@ -31,9 +31,9 @@
          The metapackage adds the AI, ML, Widgets and Search runtimes (about 50 MB), which the app does not use.
          WinUI: XAML and backdrops; Foundation: folder picker; InteractiveExperiences: AppWindow and Composition.
          GeneratePathProperty defines $(PkgMicrosoft_WindowsAppSDK_WinUI), the package folder that holds its license. -->
-    <PackageReference Include="Microsoft.WindowsAppSDK.WinUI" Version="2.3.9" GeneratePathProperty="true" />
-    <PackageReference Include="Microsoft.WindowsAppSDK.Foundation" Version="2.3.12" />
-    <PackageReference Include="Microsoft.WindowsAppSDK.InteractiveExperiences" Version="2.1.9" />
+    <PackageReference Include="Microsoft.WindowsAppSDK.WinUI" Version="2.7.0" GeneratePathProperty="true" />
+    <PackageReference Include="Microsoft.WindowsAppSDK.Foundation" Version="2.7.0" />
+    <PackageReference Include="Microsoft.WindowsAppSDK.InteractiveExperiences" Version="2.7.0" />
   </ItemGroup>
 
   <!-- App icon (a redesign of the original Scanner's): window and title bar. -->
